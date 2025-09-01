@@ -1,0 +1,1 @@
+Have you ever wondered how the quadratic formula is solved? If you did not already know how to...check out this repository it has a coded calculator to solve it for you just input the numbers and the answer will be returned. This and other fun algebra problems are coded here.
